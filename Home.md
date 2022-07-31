@@ -1,4 +1,4 @@
-Welcome to the StrayModdingWiki wiki!
+Welcome to the StrayModdingWiki wiki!  Join the Stray Modding discord to ask questions: https://discord.gg/v2e7SbsJTW
 
 - If you want to use the Stray Mod Loader to help load a blueprint mod, check out the [tutorial]().
 - For using the Stray Template Project, check out its [tutorial]().
